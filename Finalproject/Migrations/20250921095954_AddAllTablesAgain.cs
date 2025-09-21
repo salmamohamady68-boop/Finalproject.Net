@@ -7,7 +7,7 @@
 namespace Finalproject.Migrations
 {
     /// <inheritdoc />
-    public partial class finalprognet : Migration
+    public partial class AddAllTablesAgain : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

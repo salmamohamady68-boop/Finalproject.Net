@@ -11,8 +11,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Finalproject.Migrations
 {
     [DbContext(typeof(MyContext))]
-    [Migration("20250914154911_finalprog.net")]
-    partial class finalprognet
+    [Migration("20250921095954_AddAllTablesAgain")]
+    partial class AddAllTablesAgain
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

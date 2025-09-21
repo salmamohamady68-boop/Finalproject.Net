@@ -8,7 +8,7 @@ namespace Finalproject.Context
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            string connectionString = "Server=SALMA\\SQLEXPRESS;Database=GEFCorefinalproj.Net;Trusted_Connection=True;TrustServerCertificate=true";
+            string connectionString = "Server=SALMA\\SQLEXPRESS;Database=GEFCoreFinalProjectNet;Trusted_Connection=True;TrustServerCertificate=true";
             optionsBuilder.UseSqlServer(connectionString);
         }
 
